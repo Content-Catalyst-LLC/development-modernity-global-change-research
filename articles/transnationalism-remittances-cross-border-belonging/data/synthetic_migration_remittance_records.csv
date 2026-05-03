@@ -1,0 +1,5 @@
+migration_id,origin_note,destination_note,migration_type,remittance_flag,household_effect_note,sensitivity_flag
+M001,synthetic_rural_origin,synthetic_city_destination,labor_migration,yes,supports education expenses,medium
+M002,synthetic_town_origin,synthetic_cross_border_destination,transnational_migration,yes,creates care burden for elder relative,medium
+M003,synthetic_coastal_origin,synthetic_inland_destination,climate_related_mobility,no,changes household labor pattern,medium
+M004,synthetic_city_origin,synthetic_platform_work_destination,digital_labor_mobility,no,unstable income and flexible schedule,low

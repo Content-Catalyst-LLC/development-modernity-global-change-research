@@ -1,0 +1,6 @@
+project_id,project_type,institution_label,official_category,stated_goal,policy_practice_gap_flag,sensitivity_flag
+P001,infrastructure,synthetic_development_agency,mobility,improve market access,possible,low
+P002,microfinance,synthetic_ngo,empowerment,increase household enterprise,possible,medium
+P003,climate_adaptation,synthetic_public_program,resilience,reduce flood vulnerability,possible,medium
+P004,digital_governance,synthetic_state_agency,inclusion,expand service access,possible,medium
+P005,agricultural_reform,synthetic_donor_program,productivity,increase crop yields,possible,medium
